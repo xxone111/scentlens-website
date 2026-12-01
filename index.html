@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6fc">
+  <meta name="description" content="ScentLens 闻见，将气味转译成可见、可理解、可收藏的体验。探索八维气味图谱、视觉作品与个人香廊。">
+  <meta property="og:title" content="ScentLens 闻见 · 让气味，有迹可见">
+  <meta property="og:description" content="看见气味特征，理解气味印象，收藏属于自己的气味记忆。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://xxone111.github.io/scentlens-website/assets/social-cover.jpg">
+  <meta property="og:url" content="https://xxone111.github.io/scentlens-website/">
+  <title>ScentLens 闻见 · 让气味，有迹可见</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/device.webp" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳至正文</a>
+<header class="site-header">
+  <div class="header-inner wrap">
+    <a class="brand" href="#top" aria-label="ScentLens 闻见，返回首页"><span class="brand-symbol" aria-hidden="true">∿</span><span>ScentLens<span class="brand-cn">闻见</span></span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span><span class="sr-only">打开导航</span></button>
+    <nav id="main-navigation" aria-label="主导航">
+      <a href="#product">认识闻见</a><a href="#experience">气味体验</a><a href="#how">工作方式</a><a href="#purpose">设计初衷</a>
+      <a class="nav-contact" href="#contact">与我们联系</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="hero-fluid" aria-hidden="true"></div>
+    <div class="hero-inner wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A NEW WAY TO EXPERIENCE SCENT</p>
+        <h1 id="hero-title">让气味，<br><em>有迹可见。</em></h1>
+        <p class="hero-subtitle">把气味转译成<br>可见、可理解、可收藏的体验。</p>
+        <p class="hero-description">ScentLens 闻见，用图谱、文字与视觉作品，<br class="desktop-break">让每一次试香，都留下可以回看的印象。</p>
+        <div class="hero-actions"><a href="#experience" class="button button-primary">探索气味体验</a><button type="button" class="film-button" data-open-film><span class="play-icon" aria-hidden="true"></span>观看产品演示</button></div>
+      </div>
+      <div class="hero-visual">
+        <span class="hero-watermark" aria-hidden="true">Scent<br>Lens.</span>
+        <img class="hero-device" src="assets/device.webp" alt="银白色 ScentLens 闻见设备，配有采样滑盖与圆形屏幕，底部有镜面倒影" width="1800" height="1300" fetchpriority="high">
+        <div class="device-caption"><span class="caption-line" aria-hidden="true"></span><div><span>SCENTLENS 闻见</span><small>气味感知 / 视觉转译</small></div></div>
+      </div>
+    </div>
+    <div class="hero-bottom wrap"><p>气味的另一种表达</p><span>SCENT, TRANSLATED.</span><a href="#product" aria-label="向下了解产品"><span class="scroll-stem" aria-hidden="true"></span>继续探索</a></div>
+  </section>
+
+  <section class="intro section wrap" id="product" aria-labelledby="intro-title">
+    <div class="section-label reveal"><span class="eyebrow-line"></span> MEET SCENTLENS / 认识闻见</div>
+    <div class="intro-grid">
+      <h2 id="intro-title" class="reveal">上一次试过的香，<br>你还记得吗？</h2>
+      <div class="intro-text reveal"><p>试香时的感受，常常很难描述。离开柜台之后，不同气味的印象，也容易变得模糊。</p><p>闻见把一次试香，转译成一份可以理解和留存的记录。让气味有画面，让选择有线索。</p></div>
+    </div>
+    <div class="three-values">
+      <div class="value reveal"><span class="value-en">SEE</span><h3>看见气味特征</h3><p>通过八维图谱，了解本次采样的模型识别结果。</p></div>
+      <div class="value reveal"><span class="value-en">UNDERSTAND</span><h3>理解气味印象</h3><p>用图像、关键词与简短描述，读懂抽象的气味信息。</p></div>
+      <div class="value reveal"><span class="value-en">KEEP</span><h3>留住试香记忆</h3><p>收藏每一次试香的作品，建立可以回看的个人香廊。</p></div>
+    </div>
+  </section>
+
+  <section class="experience section" id="experience" aria-labelledby="experience-title">
+    <div class="wrap">
+      <div class="section-label reveal"><span class="eyebrow-line"></span> SCENT GALLERY / 气味体验</div>
+      <div class="section-heading reveal"><h2 id="experience-title">如果气味，<br>成为一幅画。</h2><p>选择一种气味印象，<br>看看数据如何被转译成画面。</p></div>
+      <div class="experience-shell reveal">
+        <div class="sample-tabs" role="tablist" aria-label="选择气味示例">
+          <button id="tab-citrus" role="tab" aria-selected="true" aria-controls="sample-panel" data-sample="citrus"><span class="sample-swatch citrus" aria-hidden="true"></span>青野柠光<span class="tab-en">CITRUS & GREEN</span></button>
+          <button id="tab-rose" role="tab" aria-selected="false" aria-controls="sample-panel" data-sample="rose" tabindex="-1"><span class="sample-swatch rose" aria-hidden="true"></span>玫瑰余光<span class="tab-en">ROSE & WARMTH</span></button>
+          <button id="tab-wood" role="tab" aria-selected="false" aria-controls="sample-panel" data-sample="wood" tabindex="-1"><span class="sample-swatch wood" aria-hidden="true"></span>木色留白<span class="tab-en">QUIET WOOD</span></button>
+        </div>
+        <div class="sample-layout" id="sample-panel" role="tabpanel" aria-labelledby="tab-citrus" tabindex="0">
+          <figure class="scent-artwork">
+            <div class="artwork-image-wrap"><img id="sample-image" src="assets/scent-citrus.webp" alt="青草地上的柠檬与玫瑰花瓣，柠檬轮廓由柔和发光的字符纹理呈现" width="1254" height="1254" loading="lazy"><span class="artwork-label">SCENTLENS / VISUAL EXPRESSION</span></div>
+            <figcaption><div><span class="artwork-subtitle">一份气味，一种画面</span><h3 id="sample-art-title">青野柠光</h3></div><span class="artwork-mark" aria-hidden="true">S.</span></figcaption>
+          </figure>
+          <div class="sample-detail">
+            <div class="sample-detail-top"><span class="mini-label">气味印象</span><span class="example-label">预设演示样例</span></div>
+            <h3 id="sample-title">清新，落在一片青绿里。</h3>
+            <p id="sample-description" class="sample-description">柠檬的明亮轮廓与青草的绿色背景相遇，玫瑰花瓣留下轻柔的点缀。这是属于这组数据的一种视觉表达。</p>
+            <div id="sample-keywords" class="sample-keywords"><span>明亮柠檬</span><span>青绿背景</span><span>花瓣点缀</span></div>
+            <div class="profile-heading"><span class="mini-label">八维气味图谱</span><span>模型分数 · 0–1</span></div>
+            <figure class="radar-figure"><svg id="scent-radar" viewBox="0 0 420 320" role="img" aria-labelledby="radar-title radar-description"><title id="radar-title">青野柠光的八维气味图谱</title><desc id="radar-description">八个维度的模型候选分数，文字数据见下方</desc></svg></figure>
+            <details class="sample-data"><summary>查看八维数据</summary><div id="score-list" class="score-list"></div></details>
+          </div>
+        </div>
+        <p id="sample-announcement" class="sr-only" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="how section wrap" id="how" aria-labelledby="how-title">
+    <div class="section-label reveal"><span class="eyebrow-line"></span> BEHIND THE EXPERIENCE / 工作方式</div>
+    <div class="section-heading reveal"><h2 id="how-title">从一张试香纸，<br>到一份气味印象。</h2></div>
+    <div class="how-grid">
+      <figure class="hardware-visual reveal"><span class="hardware-watermark" aria-hidden="true">Inside<br>ScentLens.</span><img src="assets/device-exploded.webp" alt="ScentLens 四层结构示意，包含圆屏交互层、采样气室、传感器阵列和供电底座" width="1920" height="1080" loading="lazy"><figcaption>设备结构示意 · 位置与电子模块经过展示性简化</figcaption></figure>
+      <ol class="process-list reveal">
+        <li><span class="step-index">01</span><div><h3>采集气味</h3><p>将试香纸置于采样区域，让传感器接触挥发的气味信息。</p></div></li>
+        <li><span class="step-index">02</span><div><h3>分析特征</h3><p>八颗气体传感器记录响应，模型将特征转译成八维候选分数。</p></div></li>
+        <li><span class="step-index">03</span><div><h3>生成图文</h3><p>依据入选维度与主次关系，形成关键词、简短描述和视觉作品。</p></div></li>
+        <li><span class="step-index">04</span><div><h3>收藏回看</h3><p>在移动端保存试香结果，让每一次气味印象都有迹可循。</p></div></li>
+      </ol>
+    </div>
+    <details class="technical-details reveal"><summary><span>想了解更多技术细节？</span><span class="detail-plus" aria-hidden="true"></span></summary><div class="technical-content"><p>设备采用 8 颗 BME688 气体传感器与 ESP32-S3 控制单元，通过温度调制记录气敏电阻响应。采样数据与空气背景进行比较，再由已安装的随机森林模型完成推理。</p><p>候选维度包括柠檬、玫瑰、薰衣草、青草、桃子、丁香、雪松与香草。模型识别结果经过规则整理，决定视觉内容中的物象与主次，生成模型负责完成图文表达。</p></div></details>
+  </section>
+
+  <section class="app-section" id="app" aria-labelledby="app-title">
+    <div class="app-glow" aria-hidden="true"></div>
+    <div class="app-inner wrap">
+      <div class="app-copy reveal"><div class="section-label"><span class="eyebrow-line"></span> YOUR SCENT ARCHIVE / 个人香廊</div><h2 id="app-title">让一瞬间的气味，<br>有一个长久的<br><em>落脚之处。</em></h2><p>一次试香、一段文字、一幅画。<br>在个人香廊中，慢慢积累属于自己的气味记录。</p><ul class="app-features"><li><span>图谱与描述</span><small>回看每次试香的特征与印象</small></li><li><span>收藏与归档</span><small>让喜欢的气味作品有序留存</small></li><li><span>作品与分享</span><small>把抽象的感受变成可以交流的画面</small></li></ul></div>
+      <div class="phones reveal"><figure class="phone phone-back"><img src="assets/app-gallery.webp" alt="ScentLens App 的个人香廊页面，按卡片收藏气味作品" width="1104" height="2400" loading="lazy"></figure><figure class="phone phone-front"><img src="assets/app-result.webp" alt="ScentLens App 气味作品结果页，展示青野玫语作品与收藏、分享入口" width="1104" height="2400" loading="lazy"></figure><p class="app-image-note">App 界面展示</p></div>
+    </div>
+  </section>
+
+  <section class="purpose section wrap" id="purpose" aria-labelledby="purpose-title">
+    <div class="section-label reveal"><span class="eyebrow-line"></span> DESIGNED FOR CHOICE / 设计初衷</div>
+    <div class="purpose-grid"><div class="purpose-quote reveal"><span class="quote-mark" aria-hidden="true">“</span><h2 id="purpose-title">每个人，都应该拥有<br>选择气味的自由。</h2><p class="purpose-signature">让体验无界，让美，触手可及。</p></div><div class="purpose-text reveal"><p>闻见的起点，是对嗅觉障碍人群试香体验的关注。当气味难以直接感知，选择香水往往需要借助别人的描述。</p><p>我们希望提供另一种理解气味的线索，让图谱、文字与画面成为辅助选择的工具。这样的表达，也可以帮助更多人记录、比较与交流自己的试香印象。</p><p>每个人对气味与画面的联想都不同。闻见希望给选择多一份参考，也为个人感受保留空间。</p></div></div>
+  </section>
+
+  <section class="scenarios section" aria-labelledby="scenarios-title"><div class="wrap"><div class="section-label reveal"><span class="eyebrow-line"></span> IN EVERYDAY MOMENTS / 应用场景</div><div class="section-heading reveal"><h2 id="scenarios-title">走近气味，<br>从不同的时刻开始。</h2></div><div class="scenario-grid"><article class="scenario-personal reveal"><span class="scenario-en">FOR YOU</span><h3>给每一次个人试香，<br>留下一份印象。</h3><p>在选择香水时，多一种理解气味的方式。通过图谱与作品回看、比较，为日常使用和重要时刻积累自己的记录。</p><a href="#experience" class="text-link">体验气味的另一种表达</a></article><article class="scenario-brand reveal"><span class="scenario-en">FOR BRANDS</span><h3>给品牌门店，<br>多一种试香交流。</h3><p>用图文辅助介绍香气特征，让顾客可以带着清晰的记录继续了解产品。欢迎品牌与门店一起探讨试点场景。</p><a href="mailto:xxone111@163.com?subject=ScentLens%20%E5%93%81%E7%89%8C%E5%90%88%E4%BD%9C%E5%92%A8%E8%AF%A2" class="text-link">联系团队，探讨合作</a></article></div></div></section>
+
+  <section class="team section wrap" id="team" aria-labelledby="team-title">
+    <div class="section-label reveal"><span class="eyebrow-line"></span> PEOPLE & PROGRESS / 团队与成果</div>
+    <div class="team-grid">
+      <div class="team-intro reveal">
+        <h2 id="team-title">来自三所高校，<br>共同探索气味的表达。</h2>
+        <p>团队成员分别来自浙江大学、重庆大学和华东师范大学。我们围绕气味的感知、理解与表达，共同推进 ScentLens 闻见。</p>
+        <ul class="team-universities" aria-label="团队成员所在高校"><li>浙江大学</li><li>重庆大学</li><li>华东师范大学</li></ul>
+      </div>
+      <div class="team-achievements reveal" aria-labelledby="achievements-title">
+        <h3 id="achievements-title">现有成果</h3>
+        <ul class="award-list">
+          <li><div><span class="award-category">项目获奖</span><h4>2026 欧莱雅黑客松</h4></div><strong>冠军</strong></li>
+          <li><div><span class="award-category">赛道获奖</span><h4>浙客松 · 天猫 OPC 赛道</h4></div><strong>亚军</strong></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="press section" id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-label reveal"><span class="eyebrow-line"></span> NEWS & MOMENTS / 媒体与现场</div>
+      <div class="section-heading reveal"><h2 id="news-title">媒体报道与现场记录</h2><p>阅读赛事报道，<br>回看产品展示与团队获奖的现场。</p></div>
+      <div class="press-links reveal">
+        <a class="press-card" href="https://www.sohu.com/a/1107500361_121221168" target="_blank" rel="noopener noreferrer">
+          <div class="press-meta"><span>搜狐 · 观潮志</span><time datetime="2026-11-28">2026.11.28</time></div>
+          <h3>AI 美妆新解法：让香水气味可视化</h3>
+          <p>报道介绍「闻光」团队的气味可视化方案，以及团队在欧莱雅第二届美妆黑客松中的冠军成果。</p>
+          <span class="press-read">阅读原文<span class="sr-only">，在新窗口打开搜狐报道</span></span>
+        </a>
+        <a class="press-card" href="https://feng.ifeng.com/c/8yQKWVyQh9S" target="_blank" rel="noopener noreferrer">
+          <div class="press-meta"><span>凤凰网 · 大风号</span><time datetime="2026-11-28">2026.11.28</time></div>
+          <h3>欧莱雅第二届美妆科技黑客松决赛收官</h3>
+          <p>回顾赛事决赛，记录「闻光」团队凭借香水气味可视化 AI 应用夺冠的现场。</p>
+          <span class="press-read">阅读原文<span class="sr-only">，在新窗口打开凤凰网报道</span></span>
+        </a>
+        <a class="press-card" href="https://news.qq.com/rain/a/20261130A09GPE00" target="_blank" rel="noopener noreferrer">
+          <div class="press-meta"><span>腾讯新闻 · 上观新闻</span><time datetime="2026-11-30">2026.11.30</time></div>
+          <h3>「有意思青年」年终创变对话举行</h3>
+          <p>报道提及三所高校选手组成的「闻光」团队，以及此次美妆科技黑客松的冠军成果。</p>
+          <span class="press-read">阅读原文<span class="sr-only">，在新窗口打开腾讯新闻报道</span></span>
+        </a>
+      </div>
+      <div class="moments-heading reveal"><h3>从展示到领奖，留下真实的瞬间。</h3><p>点击照片放大查看，横向浏览更多现场影像。</p></div>
+      <div class="moments-featured reveal">
+        <figure class="moment"><button class="moment-photo" type="button" data-photo="assets/press-award-team.webp" data-caption="欧莱雅黑客松颁奖现场 · 团队获奖合影" aria-label="放大查看团队获奖合影"><img src="assets/press-award-team.webp" alt="欧莱雅黑客松颁奖现场，闻光团队手持奖杯与嘉宾合影" width="1600" height="1067" loading="lazy"></button><figcaption>欧莱雅黑客松颁奖现场 · 团队获奖合影</figcaption></figure>
+        <figure class="moment"><button class="moment-photo" type="button" data-photo="assets/press-team-demo.webp" data-caption="产品展示现场 · 交流气味可视化体验" aria-label="放大查看产品展示现场"><img src="assets/press-team-demo.webp" alt="团队成员在现场向参观者展示闻见设备和手机端气味图谱" width="1600" height="1067" loading="lazy"></button><figcaption>产品展示现场 · 交流气味可视化体验</figcaption></figure>
+      </div>
+      <div class="moments-strip reveal" role="region" aria-label="更多现场照片，可横向滚动" tabindex="0">
+        <figure class="moment"><button class="moment-photo" type="button" data-photo="assets/press-demo-app.webp" data-caption="现场试香 · 查看八维气味特征" aria-label="放大查看八维气味特征展示"><img src="assets/press-demo-app.webp" alt="体验者同时查看手机中的八维气味特征和闻见采样设备" width="1439" height="959" loading="lazy"></button><figcaption>现场试香 · 八维气味特征</figcaption></figure>
+        <figure class="moment"><button class="moment-photo" type="button" data-photo="assets/press-demo-leaflet.webp" data-caption="展台交流 · 了解闻见产品方案" aria-label="放大查看产品介绍交流"><img src="assets/press-demo-leaflet.webp" alt="参观者在闻见展台阅读产品介绍折页" width="1439" height="959" loading="lazy"></button><figcaption>展台交流 · 产品介绍</figcaption></figure>
+        <figure class="moment"><button class="moment-photo" type="button" data-photo="assets/press-demo-device.webp" data-caption="设备体验 · 用试香纸采集气味" aria-label="放大查看设备试香体验"><img src="assets/press-demo-device.webp" alt="体验者手持闻见设备，试香纸插入采样区域" width="1439" height="959" loading="lazy"></button><figcaption>设备体验 · 气味采样</figcaption></figure>
+        <figure class="moment"><button class="moment-photo" type="button" data-photo="assets/press-exhibition.webp" data-caption="展台陈列 · 从气味采样到视觉表达" aria-label="放大查看闻见展台"><img src="assets/press-exhibition.webp" alt="闻见展台上的产品介绍、香水样品和设备演示视频" width="1600" height="1067" loading="lazy"></button><figcaption>展台陈列 · 气味与画面</figcaption></figure>
+        <figure class="moment moment-portrait"><button class="moment-photo" type="button" data-photo="assets/press-team-memory.webp" data-caption="赛后的记忆 · 把团队的瞬间留在相纸里" aria-label="放大查看团队纪念照片"><img src="assets/press-team-memory.webp" alt="校园道路上，手中两张相纸记录着团队在赛事中的合影" width="1440" height="1920" loading="lazy"></button><figcaption>赛后的记忆 · 团队瞬间</figcaption></figure>
+        <figure class="moment"><button class="moment-photo" type="button" data-photo="assets/press-award-stage.webp" data-caption="颁奖舞台 · 欧莱雅美妆科技黑客松" aria-label="放大查看颁奖舞台全景"><img src="assets/press-award-stage.webp" alt="2026 欧莱雅中国有意思青年美妆科技黑客松颁奖舞台，闻光团队与嘉宾合影" width="1920" height="1279" loading="lazy"></button><figcaption>颁奖舞台 · 赛事合影</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq section wrap" aria-labelledby="faq-title"><div class="faq-grid"><div class="reveal"><div class="section-label"><span class="eyebrow-line"></span> GOOD TO KNOW / 常见问题</div><h2 id="faq-title">关于闻见，<br>你可能还想了解。</h2></div><div class="faq-list reveal">
+    <details><summary>闻见目前可以使用了吗？<span class="detail-plus" aria-hidden="true"></span></summary><p>产品现已可对外使用。如需了解当前支持的使用方式与具体体验安排，可以通过下方邮箱联系团队。</p></details>
+    <details><summary>八维图谱代表香水的成分比例吗？<span class="detail-plus" aria-hidden="true"></span></summary><p>模型采用当下普遍的八种基础香氛进行训练，但不能完全代表香水的完整组成结果或配方比例，仅用于辅助用户理解。</p></details>
+    <details><summary>生成的画面和真实气味是什么关系？<span class="detail-plus" aria-hidden="true"></span></summary><p>画面根据气味数据经过规则整理与生成式表达而形成，为理解、记忆和交流提供参考。不同人的联想可能不同，作品不等同于人的真实嗅觉感受。</p></details>
+    <details><summary>网站可以直接连接设备采样吗？<span class="detail-plus" aria-hidden="true"></span></summary><p>实际使用通过 ScentLens 设备与配套移动端完成。</p></details>
+    <details><summary>品牌门店如何了解合作方式？<span class="detail-plus" aria-hidden="true"></span></summary><p>请发送邮件至 <a href="mailto:xxone111@163.com">xxone111@163.com</a>，简单介绍品牌、使用场景和希望讨论的内容。团队将进一步沟通适用范围与试点安排。</p></details>
+  </div></div></section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title"><div class="contact-fluid" aria-hidden="true"></div><div class="wrap contact-inner reveal"><p class="section-label">LET'S MAKE SCENT VISIBLE</p><h2 id="contact-title">从了解一缕气味，<br>开始新的对话。</h2><p>产品体验、品牌合作，或是一个关于气味的想法。<br>欢迎与闻见联系。</p><a class="contact-email" href="mailto:xxone111@163.com">xxone111@163.com</a><button class="copy-email" type="button" data-copy-email>复制邮箱</button><span id="copy-status" role="status" class="copy-status"></span></div></section>
+</main>
+<footer class="site-footer wrap"><a class="brand" href="#top"><span class="brand-symbol" aria-hidden="true">∿</span><span>ScentLens<span class="brand-cn">闻见</span></span></a><p>让气味，有迹可见。</p><small>© <span id="copyright-year">2026</span> ScentLens 闻见</small></footer>
+<dialog id="film-dialog" class="film-dialog" aria-labelledby="film-title"><div class="film-dialog-top"><div><span class="mini-label">SCENTLENS / PRODUCT FILM</span><h2 id="film-title">走近闻见</h2></div><button class="dialog-close" type="button" data-close-film aria-label="关闭产品视频">×</button></div><video id="product-film" controls preload="none" playsinline poster="assets/film-poster.webp"><source src="assets/product-film.mp4" type="video/mp4">当前浏览器不支持视频播放，请<a href="assets/product-film.mp4">打开产品演示视频</a>。</video><p class="film-note">产品演示视频 · 展示界面及外观以实际产品为准</p></dialog>
+<dialog id="photo-dialog" class="photo-dialog" aria-labelledby="photo-caption"><button class="dialog-close photo-close" type="button" data-close-photo aria-label="关闭照片">×</button><figure><img id="photo-full" alt=""><figcaption id="photo-caption"></figcaption></figure></dialog>
+<noscript><div class="noscript-message">当前浏览器未启用 JavaScript，气味示例显示默认作品。产品介绍与邮件联系仍可正常使用。<a href="assets/product-film.mp4">观看产品视频</a></div></noscript>
+</body>
+</html>
